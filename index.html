@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spanish Chart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Spanish -AR Conjugation Chart</h1>
+
+    <div class="filter-card">
+        <div class="filter-row">
+            <span class="filter-label">Quick view:</span>
+            <div class="button-group">
+                <button type="button" class="btn active" data-preset="all">Show All</button>
+                <button type="button" class="btn" data-preset="present">Present only</button>
+                <button type="button" class="btn" data-preset="preterite">Preterite only</button>
+                <button type="button" class="btn" data-preset="imperfect">Imperfect only</button>
+                <button type="button" class="btn" data-preset="conditional">Conditional only</button>
+                <button type="button" class="btn" data-preset="future">Future only</button>
+            </div>
+        </div>
+
+        <div class="filter-row">
+            <span class="filter-label">Columns:</span>
+            <div class="checkbox-group">
+                <label class="checkbox-pill">
+                    <input type="checkbox" class="col-toggle" data-col="pronoun" checked>
+                    <span>Pronoun</span>
+                </label>
+                <label class="checkbox-pill">
+                    <input type="checkbox" class="col-toggle" data-col="present" checked>
+                    <span>Present</span>
+                </label>
+                <label class="checkbox-pill">
+                    <input type="checkbox" class="col-toggle" data-col="preterite" checked>
+                    <span>Preterite</span>
+                </label>
+                <label class="checkbox-pill">
+                    <input type="checkbox" class="col-toggle" data-col="imperfect" checked>
+                    <span>Imperfect</span>
+                </label>
+                <label class="checkbox-pill">
+                    <input type="checkbox" class="col-toggle" data-col="conditional" checked>
+                    <span>Conditional</span>
+                </label>
+                <label class="checkbox-pill">
+                    <input type="checkbox" class="col-toggle" data-col="future" checked>
+                    <span>Future</span>
+                </label>
+            </div>
+        </div>
+    </div>
+
+    <div class="table-container">
+        <table id="conjugation-table">
+            <thead>
+                <tr>
+                    <th class="col-pronoun">Pronoun</th>
+                    <th class="col-present">Present</th>
+                    <th class="col-preterite">Preterite</th>
+                    <th class="col-imperfect">Imperfect</th>
+                    <th class="col-conditional">Conditional</th>
+                    <th class="col-future">Future</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr id="no-columns-row" style="display: none;">
+                    <td colspan="6">No columns selected. Check a column above to display conjugations.</td>
+                </tr>
+
+                <tr>
+                    <td class="col-pronoun">Yo</td>
+                    <td class="col-present">-o</td>
+                    <td class="col-preterite">-é</td>
+                    <td class="col-imperfect">-aba</td>
+                    <td class="col-conditional">-ía</td>
+                    <td class="col-future">-é</td>
+                </tr>
+
+                <tr>
+                    <td class="col-pronoun">Tú</td>
+                    <td class="col-present">-as</td>
+                    <td class="col-preterite">-aste</td>
+                    <td class="col-imperfect">-abas</td>
+                    <td class="col-conditional">-ías</td>
+                    <td class="col-future">-ás</td>
+                </tr>
+
+                <tr>
+                    <td class="col-pronoun">Él/Ella/Usted</td>
+                    <td class="col-present">-a</td>
+                    <td class="col-preterite">-ó</td>
+                    <td class="col-imperfect">-aba</td>
+                    <td class="col-conditional">-ía</td>
+                    <td class="col-future">-á</td>
+                </tr>
+
+                <tr>
+                    <td class="col-pronoun">Nosotros</td>
+                    <td class="col-present">-amos</td>
+                    <td class="col-preterite">-amos</td>
+                    <td class="col-imperfect">-ábamos</td>
+                    <td class="col-conditional">-íamos</td>
+                    <td class="col-future">-emos</td>
+                </tr>
+
+                <tr>
+                    <td class="col-pronoun">Vosotros</td>
+                    <td class="col-present">-áis</td>
+                    <td class="col-preterite">-asteis</td>
+                    <td class="col-imperfect">-abais</td>
+                    <td class="col-conditional">-íais</td>
+                    <td class="col-future">-éis</td>
+                </tr>
+
+                <tr>
+                    <td class="col-pronoun">Ellos/Ellas/Ustedes</td>
+                    <td class="col-present">-an</td>
+                    <td class="col-preterite">-aron</td>
+                    <td class="col-imperfect">-aban</td>
+                    <td class="col-conditional">-ían</td>
+                    <td class="col-future">-án</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
