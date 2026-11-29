@@ -7,9 +7,82 @@ body {
     margin: 0 auto;
 }
 
+/* Navigation */
+.nav-bar {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+    padding-bottom: 14px;
+    border-bottom: 2px solid #ecd8c2;
+}
+
+.nav-link {
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    color: #6d5b4a;
+    padding: 8px 18px;
+    border-radius: 8px;
+    background: #ffffff;
+    border: 1px solid #dcd1c4;
+    transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+    background: #fdf3e4;
+    border-color: #f4aa41;
+    color: #92540b;
+}
+
+.nav-link.active {
+    background: #f4aa41;
+    border-color: #e09832;
+    color: #ffffff;
+    box-shadow: 0 2px 6px rgba(244, 170, 65, 0.35);
+}
+
 h1 {
     color: #2c251e;
     margin-bottom: 20px;
+}
+
+.page-description {
+    color: #665b4f;
+    font-size: 15px;
+    margin-top: -12px;
+    margin-bottom: 20px;
+}
+
+/* Search Bar */
+.search-container {
+    margin-bottom: 16px;
+    position: relative;
+}
+
+.search-input {
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 15px;
+    border: 1px solid #dcd1c4;
+    border-radius: 8px;
+    box-sizing: border-box;
+    background: #ffffff;
+    color: #333;
+    transition: all 0.2s ease;
+}
+
+.search-input:focus {
+    outline: none;
+    border-color: #f4aa41;
+    box-shadow: 0 0 0 3px rgba(244, 170, 65, 0.25);
+}
+
+.results-count {
+    font-size: 13px;
+    color: #7b6f61;
+    margin-top: 6px;
+    margin-bottom: 16px;
+    font-weight: 500;
 }
 
 /* Filter Controls */
@@ -18,7 +91,7 @@ h1 {
     border: 1px solid #e2dacd;
     border-radius: 10px;
     padding: 16px 20px;
-    margin-bottom: 24px;
+    margin-bottom: 20px;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
 }
 
@@ -29,7 +102,7 @@ h1 {
     gap: 10px;
 }
 
-.filter-row + .filter-row {
+.filter-row+.filter-row {
     margin-top: 14px;
     padding-top: 14px;
     border-top: 1px dashed #e8dfd5;
@@ -110,6 +183,46 @@ h1 {
     margin: 0;
 }
 
+/* Category Badges */
+.cat-tag {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.cat-explaining {
+    background: #fef0db;
+    color: #92540b;
+    border: 1px solid #f6cf9c;
+}
+
+.cat-contrasting {
+    background: #e6f0fa;
+    color: #1a5fb4;
+    border: 1px solid #b5d5f5;
+}
+
+.cat-adding {
+    background: #e8f5e9;
+    color: #237827;
+    border: 1px solid #bde5bf;
+}
+
+.cat-time {
+    background: #f4eafd;
+    color: #72209d;
+    border: 1px solid #debff7;
+}
+
+.cat-opinion {
+    background: #fdf3e7;
+    color: #c05206;
+    border: 1px solid #fad2ad;
+}
+
 /* Table Styling */
 .table-container {
     overflow-x: auto;
@@ -126,23 +239,46 @@ table {
 th {
     background: #f4aa41;
     color: #2b2010;
-    padding: 12px 10px;
+    padding: 12px 14px;
     font-size: 15px;
     letter-spacing: 0.3px;
+    text-align: left;
+}
+
+#conjugation-table th {
+    text-align: center;
 }
 
 td {
     border: 1px solid #ebe2d5;
-    padding: 11px 10px;
-    text-align: center;
+    padding: 12px 14px;
     font-size: 15px;
     background: #ffffff;
+}
+
+#conjugation-table td {
+    text-align: center;
 }
 
 td.col-pronoun {
     font-weight: bold;
     color: #49392b;
     background: #faf6f0;
+}
+
+td.col-connector {
+    font-weight: bold;
+    color: #9c4800;
+    font-size: 15.5px;
+}
+
+td.col-meaning {
+    color: #2f2a24;
+}
+
+td.col-example {
+    font-style: italic;
+    color: #4f463c;
 }
 
 tbody tr:hover td {
@@ -153,19 +289,30 @@ tbody tr:hover td.col-pronoun {
     background: #f5eee2;
 }
 
-#no-columns-row td {
-    padding: 28px;
-    color: #8c8275;
-    font-style: italic;
-    background: #ffffff;
-}
 
-/* Column Visibility Hiding Rules */
-table.hide-pronoun .col-pronoun,
-table.hide-present .col-present,
-table.hide-preterite .col-preterite,
-table.hide-imperfect .col-imperfect,
-table.hide-conditional .col-conditional,
-table.hide-future .col-future {
-    display: none;
-}
+    #no-columns-row td,
+    #no-results-row td {
+        padding: 28px;
+        text-align: center;
+        color: #8c8275;
+        font-style: italic;
+        background: #ffffff;
+    }
+
+    /* Conjugation Column Visibility Hiding Rules */
+    table.hide-pronoun .col-pronoun,
+    table.hide-present .col-present,
+    table.hide-preterite .col-preterite,
+    table.hide-imperfect .col-imperfect,
+    table.hide-conditional .col-conditional,
+    table.hide-future .col-future {
+        display: none;
+    }
+
+    /* Connector Column Visibility Hiding Rules */
+    table.hide-function .col-function,
+    table.hide-connector .col-connector,
+    table.hide-meaning .col-meaning,
+    table.hide-example .col-example {
+        display: none;
+    }

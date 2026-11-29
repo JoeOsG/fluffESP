@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spanish Connector Words</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="nav-bar">
+        <a href="index.html" class="nav-link">Conjugations</a>
+        <a href="connectors.html" class="nav-link active">Connector Words</a>
+    </nav>
+
+    <h1>Spanish Connector Words</h1>
+    <p class="page-description">Master essential conversation connectors to speak fluently and connect your ideas naturally.</p>
+
+    <div class="search-container">
+        <input type="text" id="connector-search" class="search-input" placeholder="Search connectors, meanings, or examples... (e.g., porque, however, sin embargo)">
+    </div>
+
+    <div class="filter-card">
+        <div class="filter-row">
+            <span class="filter-label">Category:</span>
+            <div class="button-group" id="category-filters">
+                <button type="button" class="btn active" data-category="all">All (24)</button>
+                <button type="button" class="btn" data-category="explaining">Explaining / Justifying (5)</button>
+                <button type="button" class="btn" data-category="contrasting">Contrasting / Nuance (5)</button>
+                <button type="button" class="btn" data-category="adding">Adding / Clarifying (5)</button>
+                <button type="button" class="btn" data-category="time">Time & Sequence (5)</button>
+                <button type="button" class="btn" data-category="opinion">Opinion & Hypotheticals (4)</button>
+            </div>
+        </div>
+
+        <div class="filter-row">
+            <span class="filter-label">Study Presets:</span>
+            <div class="button-group" id="study-presets">
+                <button type="button" class="btn active" data-preset="all">Show All</button>
+                <button type="button" class="btn" data-preset="hide-meanings">Quiz: Hide Meanings</button>
+                <button type="button" class="btn" data-preset="hide-spanish">Quiz: Hide Spanish</button>
+                <button type="button" class="btn" data-preset="hide-examples">Hide Examples</button>
+            </div>
+        </div>
+
+        <div class="filter-row">
+            <span class="filter-label">Columns:</span>
+            <div class="checkbox-group" id="column-toggles">
+                <label class="checkbox-pill">
+                    <input type="checkbox" class="col-toggle" data-col="function" checked>
+                    <span>Function</span>
+                </label>
+                <label class="checkbox-pill">
+                    <input type="checkbox" class="col-toggle" data-col="connector" checked>
+                    <span>Spanish Connector</span>
+                </label>
+                <label class="checkbox-pill">
+                    <input type="checkbox" class="col-toggle" data-col="meaning" checked>
+                    <span>Natural English Meaning</span>
+                </label>
+                <label class="checkbox-pill">
+                    <input type="checkbox" class="col-toggle" data-col="example" checked>
+                    <span>Quick Example</span>
+                </label>
+            </div>
+        </div>
+    </div>
+
+    <div class="results-count" id="results-count">Showing 24 of 24 connectors</div>
+
+    <div class="table-container">
+        <table id="connectors-table">
+            <thead>
+                <tr>
+                    <th class="col-function">Function</th>
+                    <th class="col-connector">Spanish Connector</th>
+                    <th class="col-meaning">Natural English Meaning</th>
+                    <th class="col-example">Quick Example</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr id="no-results-row" style="display: none;">
+                    <td colspan="4">No connectors match your search or filters.</td>
+                </tr>
+
+                <!-- Explaining / Justifying -->
+                <tr data-category="explaining">
+                    <td class="col-function"><span class="cat-tag cat-explaining">Explaining / Justifying</span></td>
+                    <td class="col-connector">Es que...</td>
+                    <td class="col-meaning">The thing is... / It's just that...</td>
+                    <td class="col-example">"No salgo hoy, es que estoy cansada."</td>
+                </tr>
+                <tr data-category="explaining">
+                    <td class="col-function"><span class="cat-tag cat-explaining">Explaining / Justifying</span></td>
+                    <td class="col-connector">Porque</td>
+                    <td class="col-meaning">Because</td>
+                    <td class="col-example">Estudio porque quiero ser fluida.</td>
+                </tr>
+                <tr data-category="explaining">
+                    <td class="col-function"><span class="cat-tag cat-explaining">Explaining / Justifying</span></td>
+                    <td class="col-connector">Ya que / Como</td>
+                    <td class="col-meaning">Since / Seeing that (at start of sentence)</td>
+                    <td class="col-example">"Como tengo tiempo, voy a leer."</td>
+                </tr>
+                <tr data-category="explaining">
+                    <td class="col-function"><span class="cat-tag cat-explaining">Explaining / Justifying</span></td>
+                    <td class="col-connector">Por eso</td>
+                    <td class="col-meaning">That's why / So</td>
+                    <td class="col-example">"Dormí mal, por eso no tengo energía."</td>
+                </tr>
+                <tr data-category="explaining">
+                    <td class="col-function"><span class="cat-tag cat-explaining">Explaining / Justifying</span></td>
+                    <td class="col-connector">Así que</td>
+                    <td class="col-meaning">So / Therefore</td>
+                    <td class="col-example">"Tengo hambre, así que voy a comer."</td>
+                </tr>
+
+                <!-- Contrasting / Nuance -->
+                <tr data-category="contrasting">
+                    <td class="col-function"><span class="cat-tag cat-contrasting">Contrasting / Nuance</span></td>
+                    <td class="col-connector">Pero</td>
+                    <td class="col-meaning">But</td>
+                    <td class="col-example">"Quiero hablar, pero me cuesta."</td>
+                </tr>
+                <tr data-category="contrasting">
+                    <td class="col-function"><span class="cat-tag cat-contrasting">Contrasting / Nuance</span></td>
+                    <td class="col-connector">Aunque</td>
+                    <td class="col-meaning">Even though / Although</td>
+                    <td class="col-example">"Aunque es difícil, sigo practicando."</td>
+                </tr>
+                <tr data-category="contrasting">
+                    <td class="col-function"><span class="cat-tag cat-contrasting">Contrasting / Nuance</span></td>
+                    <td class="col-connector">Sin embargo</td>
+                    <td class="col-meaning">However</td>
+                    <td class="col-example">"Es largo; sin embargo, es interesante."</td>
+                </tr>
+                <tr data-category="contrasting">
+                    <td class="col-function"><span class="cat-tag cat-contrasting">Contrasting / Nuance</span></td>
+                    <td class="col-connector">En cambio</td>
+                    <td class="col-meaning">On the other hand / Whereas</td>
+                    <td class="col-example">"Él trabaja; yo, en cambio, estudio."</td>
+                </tr>
+                <tr data-category="contrasting">
+                    <td class="col-function"><span class="cat-tag cat-contrasting">Contrasting / Nuance</span></td>
+                    <td class="col-connector">A pesar de que</td>
+                    <td class="col-meaning">Despite the fact that</td>
+                    <td class="col-example">"A pesar de que sé las reglas, dudo."</td>
+                </tr>
+
+                <!-- Adding / Clarifying -->
+                <tr data-category="adding">
+                    <td class="col-function"><span class="cat-tag cat-adding">Adding / Clarifying</span></td>
+                    <td class="col-connector">Además</td>
+                    <td class="col-meaning">Besides / On top of that / Also</td>
+                    <td class="col-example">"Es atento y, además, muy gracioso."</td>
+                </tr>
+                <tr data-category="adding">
+                    <td class="col-function"><span class="cat-tag cat-adding">Adding / Clarifying</span></td>
+                    <td class="col-connector">De hecho</td>
+                    <td class="col-meaning">Actually / In fact</td>
+                    <td class="col-example">"No es fácil; de hecho, frustra mucho."</td>
+                </tr>
+                <tr data-category="adding">
+                    <td class="col-function"><span class="cat-tag cat-adding">Adding / Clarifying</span></td>
+                    <td class="col-connector">O sea</td>
+                    <td class="col-meaning">I mean / In other words (massive filler)</td>
+                    <td class="col-example">"No entiendo, o sea, me pierdo rápido."</td>
+                </tr>
+                <tr data-category="adding">
+                    <td class="col-function"><span class="cat-tag cat-adding">Adding / Clarifying</span></td>
+                    <td class="col-connector">Es decir</td>
+                    <td class="col-meaning">That is to say</td>
+                    <td class="col-example">"Soy principiante, es decir, sé poco."</td>
+                </tr>
+                <tr data-category="adding">
+                    <td class="col-function"><span class="cat-tag cat-adding">Adding / Clarifying</span></td>
+                    <td class="col-connector">Sobre todo</td>
+                    <td class="col-meaning">Above all / Especially</td>
+                    <td class="col-example">"Me gusta leer, sobre todo psicología."</td>
+                </tr>
+
+                <!-- Time & Sequence -->
+                <tr data-category="time">
+                    <td class="col-function"><span class="cat-tag cat-time">Time & Sequence</span></td>
+                    <td class="col-connector">Entonces</td>
+                    <td class="col-meaning">So / Then</td>
+                    <td class="col-example">"Entonces, ¿qué hago ahora?"</td>
+                </tr>
+                <tr data-category="time">
+                    <td class="col-function"><span class="cat-tag cat-time">Time & Sequence</span></td>
+                    <td class="col-connector">Luego / Después</td>
+                    <td class="col-meaning">Later / Afterwards</td>
+                    <td class="col-example">Trabajo primero y luego descanso.</td>
+                </tr>
+                <tr data-category="time">
+                    <td class="col-function"><span class="cat-tag cat-time">Time & Sequence</span></td>
+                    <td class="col-connector">Mientras</td>
+                    <td class="col-meaning">While</td>
+                    <td class="col-example">Escucho español mientras camino.</td>
+                </tr>
+                <tr data-category="time">
+                    <td class="col-function"><span class="cat-tag cat-time">Time & Sequence</span></td>
+                    <td class="col-connector">Al final</td>
+                    <td class="col-meaning">In the end / Ultimately</td>
+                    <td class="col-example">"Al final, todo tiene sentido."</td>
+                </tr>
+                <tr data-category="time">
+                    <td class="col-function"><span class="cat-tag cat-time">Time & Sequence</span></td>
+                    <td class="col-connector">De repente</td>
+                    <td class="col-meaning">Suddenly</td>
+                    <td class="col-example">"De repente, entendí la frase."</td>
+                </tr>
+
+                <!-- Opinion & Hypotheticals -->
+                <tr data-category="opinion">
+                    <td class="col-function"><span class="cat-tag cat-opinion">Opinion & Hypotheticals</span></td>
+                    <td class="col-connector">Creo que...</td>
+                    <td class="col-meaning">I think that...</td>
+                    <td class="col-example">Creo que este método funciona.</td>
+                </tr>
+                <tr data-category="opinion">
+                    <td class="col-function"><span class="cat-tag cat-opinion">Opinion & Hypotheticals</span></td>
+                    <td class="col-connector">Para mí / A mí me parece</td>
+                    <td class="col-meaning">To me / It seems to me</td>
+                    <td class="col-example">"Para mí, la gramática cansa."</td>
+                </tr>
+                <tr data-category="opinion">
+                    <td class="col-function"><span class="cat-tag cat-opinion">Opinion & Hypotheticals</span></td>
+                    <td class="col-connector">Si...</td>
+                    <td class="col-meaning">If...</td>
+                    <td class="col-example">"Si practico diario, mejoro."</td>
+                </tr>
+                <tr data-category="opinion">
+                    <td class="col-function"><span class="cat-tag cat-opinion">Opinion & Hypotheticals</span></td>
+                    <td class="col-connector">Depende de...</td>
+                    <td class="col-meaning">It depends on...</td>
+                    <td class="col-example">Depende de cuánta energía tenga.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script src="connectors.js"></script>
+</body>
+
+</html>
